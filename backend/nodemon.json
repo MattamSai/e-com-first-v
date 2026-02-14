@@ -1,0 +1,27 @@
+{
+  "watch": [
+    "index.js",
+    "controllers",
+    "routes",
+    "models"
+  ],
+
+  "ignore": [
+    "node_modules",
+    "*.log",
+    "logs",
+    "uploads",
+    "temp",
+    "database.sqlite",
+    "*.sqlite",
+    "*.db",
+    ".git",
+    "audits",
+    "dist"
+  ],
+
+  "ext": "js,json",
+
+  "delay": 500
+}
+
